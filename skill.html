@@ -1,66 +1,185 @@
-<!-- skills.html -->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AFK | Skills | Md. Abrar Faiyaj Khan</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <meta name="description" content="Technical skills and technologies of Md. Abrar Faiyaj Khan Tanim.">
+
+    <title>Skills | Md. Abrar Faiyaj Khan Tanim</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-<nav id="navbar">
-    <div class="nav-container">
-        <div class="logo">AFK<span>.</span></div>
-        <div class="menu-toggle" id="mobile-menu">
-            <i class="fas fa-bars"></i>
+<body class="skills-page">
+
+    <nav id="navbar">
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">AFK<span>.</span></a>
+
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="skill.html" class="nav-link active">Skills</a></li>
+                <li><a href="project.html" class="nav-link">Projects</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+
         </div>
-        <ul class="nav-links" id="nav-links">
-            <a href="index.html" class="nav-link">Home</a>
-            <li><a href="about.html" class="nav-link">About</a></li>
-            <li><a href="skill.html" class="nav-link active">Skills</a></li>
-            <li><a href="project.html" class="nav-link">Projects</a></li>
-            <li><a href="contact.html" class="nav-link">Contact</a></li>
-        </ul>
-    </div>
-</nav>
+    </nav>
 
-<section id="skills">
-    <h2 class="section-title">Technical Arsenal</h2>
-    <div class="skills-grid">
-        <div class="skills-grid">
-<div class="skills-grid">
+    <main id="skills">
 
-    <div class="skill-card"><i class="fab fa-html5"></i> HTML5</div>
-    <div class="skill-card"><i class="fab fa-css3-alt"></i> CSS3</div>
-    <div class="skill-card"><i class="fab fa-js"></i> JavaScript</div>
-    <div class="skill-card"><i class="fab fa-react"></i> React</div>
-    <div class="skill-card"><i class="fab fa-node-js"></i> Node.js</div>
+        <div class="skills-header">
+            <span class="skills-eyebrow">WHAT I WORK WITH</span>
 
-    <div class="skill-card"><i class="fab fa-java"></i> Java</div>
-    <div class="skill-card"><i class="fab fa-python"></i> Python</div>
-    <div class="skill-card"><i class="fas fa-code"></i> C</div>
-    <div class="skill-card"><i class="fas fa-code"></i> C++</div>
+            <h1 class="section-title">
+                My Technical <span>Skills</span>
+            </h1>
 
-    <div class="skill-card"><i class="fas fa-database"></i> SQL</div>
-    <div class="skill-card"><i class="fas fa-fire"></i> Firebase</div>
-    <div class="skill-card"><i class="fab fa-android"></i> Android Development</div>
+            <p class="skills-intro">
+                A collection of programming languages, technologies and
+                development tools that I have explored and worked with
+                throughout my Computer Science and Engineering journey.
+            </p>
+        </div>
 
-    <div class="skill-card"><i class="fab fa-git-alt"></i> Git</div>
-    <div class="skill-card"><i class="fab fa-github"></i> GitHub</div>
-    <div class="skill-card"><i class="fab fa-linux"></i> Linux</div>
+        <!-- Programming Languages -->
+        <section class="skill-category">
+            <div class="category-heading">
+                <span class="category-icon"><i class="fas fa-code"></i></span>
+                <div>
+                    <h2>Programming Languages</h2>
+                    <p>Languages for programming and problem solving.</p>
+                </div>
+            </div>
 
-</div>
-</div>
-    </div>
-</section>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-code"></i><span>C</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-code"></i><span>C++</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-java"></i><span>Java</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-python"></i><span>Python</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js"></i><span>JavaScript</span>
+                </div>
+            </div>
+        </section>
 
-<footer>
-    <p>© 2025 Md. Abrar Faiyaj Khan | Built with <i class="fas fa-heart" style="color:#fda085;"></i> and gradient vibes</p>
-</footer>
+        <!-- Web Development -->
+        <section class="skill-category">
+            <div class="category-heading">
+                <span class="category-icon"><i class="fas fa-globe"></i></span>
+                <div>
+                    <h2>Web Development</h2>
+                    <p>Technologies for building websites and applications.</p>
+                </div>
+            </div>
 
-<script src="script.js"></script>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-html5"></i><span>HTML5</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt"></i><span>CSS3</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-react"></i><span>React</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-node-js"></i><span>Node.js</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Database and Backend -->
+        <section class="skill-category">
+            <div class="category-heading">
+                <span class="category-icon"><i class="fas fa-database"></i></span>
+                <div>
+                    <h2>Database & Backend</h2>
+                    <p>Data management and backend technologies.</p>
+                </div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-database"></i><span>SQL</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-fire"></i><span>Firebase</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mobile Development -->
+        <section class="skill-category">
+            <div class="category-heading">
+                <span class="category-icon"><i class="fab fa-android"></i></span>
+                <div>
+                    <h2>Mobile Development</h2>
+                    <p>Mobile application development technologies.</p>
+                </div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-android"></i><span>Android Development</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools -->
+        <section class="skill-category">
+            <div class="category-heading">
+                <span class="category-icon"><i class="fas fa-toolbox"></i></span>
+                <div>
+                    <h2>Tools & Environment</h2>
+                    <p>Tools and environments used in development.</p>
+                </div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fab fa-git-alt"></i><span>Git</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-github"></i><span>GitHub</span>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-linux"></i><span>Linux</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            © 2026 Md. Abrar Faiyaj Khan Tanim.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
